@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A playful mobile-first guest review wall for house legends, late dinners, couch rescues, and suspiciously good nights."
+    />
+    <meta name="theme-color" content="#f36c3d" />
+    <title>Gál-Omoragbon Rezidencia</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro__glow intro__glow--left" aria-hidden="true"></div>
+      <div class="intro__glow intro__glow--right" aria-hidden="true"></div>
+
+      <div class="intro__inner">
+        <p class="intro__welcome" data-i18n="introWelcome">Thanks for staying with us.</p>
+        <h1 class="intro__title" id="intro-title">Gál-Omoragbon Rezidencia</h1>
+        <p class="intro__hint" data-i18n="introHint">
+          Scroll down for the highly official household archive.
+        </p>
+
+        <div class="intro__portrait">
+          <img
+            class="intro__portrait-image"
+            src="assets/couple-cutout-placeholder.svg"
+            alt="Placeholder for a background-free portrait"
+          />
+        </div>
+      </div>
+    </section>
+
+    <div class="page-shell">
+      <header class="topbar" data-reveal>
+        <a class="brand" href="#home" aria-label="Gál-Omoragbon Rezidencia home">
+          <span class="brand__dot"></span>
+          <span class="brand__name">Gál-Omoragbon Rezidencia</span>
+        </a>
+
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button class="lang-toggle__button is-active" type="button" data-lang-button="en">
+            EN
+          </button>
+          <button class="lang-toggle__button" type="button" data-lang-button="hu">HU</button>
+        </div>
+      </header>
+
+      <main id="home">
+        <section class="hero" data-reveal>
+          <div class="hero__copy">
+            <p class="eyebrow" data-i18n="eyebrow">A deeply professional archive of household testimony</p>
+            <h2 class="hero__title" data-i18n="heroTitle">
+              For guests, dinner survivors, and people who somehow stayed until sunrise.
+            </h2>
+            <p class="hero__lede" data-i18n="heroLede">
+              Built for the people who slept over, got fed, got a little too comfortable, or
+              briefly became part of family history.
+            </p>
+
+            <a class="hero__cta" href="#reviews" data-i18n="heroCta">Inspect Recent Allegations</a>
+          </div>
+
+          <div class="hero__stage">
+            <div class="hero__halo"></div>
+            <div class="hero__backdrop"></div>
+            <p class="eyebrow" data-i18n="stageEyebrow">Future score logic</p>
+            <h3 class="hero__stage-title" data-i18n="stageTitle">
+              The rating scales can be delightfully unhinged.
+            </h3>
+            <p class="hero__stage-body" data-i18n="stageBody">
+              Later the form can offer preset joke ranges instead of normal ratings.
+            </p>
+
+            <div class="scale-preview" aria-label="Example rating scales">
+              <span class="scale-pill" data-i18n="scale1">1-17 pillows</span>
+              <span class="scale-pill" data-i18n="scale2">12-39 vibes</span>
+              <span class="scale-pill" data-i18n="scale3">0-5 snack crimes</span>
+              <span class="scale-pill" data-i18n="scale4">3-11 regrets</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="feature-strip" data-reveal>
+          <article class="feature-card feature-card--warm">
+            <p class="feature-card__kicker" data-i18n="feature1Kicker">Mobile-first mood</p>
+            <h2 data-i18n="feature1Title">Built for one-handed reviews while walking to the tram.</h2>
+          </article>
+          <article class="feature-card feature-card--light">
+            <p class="feature-card__kicker" data-i18n="feature2Kicker">Form wiring later</p>
+            <h2 data-i18n="feature2Title">Dummy content now, real guest testimony when you are ready.</h2>
+          </article>
+        </section>
+
+        <section class="kiosk" data-reveal>
+          <div class="kiosk__copy">
+            <p class="eyebrow" data-i18n="kioskEyebrow">Submission kiosk</p>
+            <h2 data-i18n="kioskTitle">The funny review button can live here later.</h2>
+            <p data-i18n="kioskBody">
+              For now this is a dressed-up placeholder, so we can focus on the look and feel
+              before connecting the real form.
+            </p>
+          </div>
+          <button class="kiosk__button" type="button" aria-disabled="true" data-i18n="kioskButton">
+            Submit My Highly Reliable Statement
+          </button>
+        </section>
+
+        <section class="reviews" id="reviews" data-reveal>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow" data-i18n="reviewsEyebrow">Public record</p>
+              <h2 data-i18n="reviewsTitle">Recent guest findings</h2>
+            </div>
+            <p class="section-heading__note" data-i18n="reviewsNote">
+              Dummy entries for now. Later these can come from Google Sheets every 15 seconds.
+            </p>
+          </div>
+
+          <div class="filter-row" id="filter-row" role="tablist" aria-label="Review filters"></div>
+
+          <div class="review-list" id="review-list" aria-live="polite"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

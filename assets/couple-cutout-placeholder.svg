@@ -1,0 +1,37 @@
+<svg width="640" height="900" viewBox="0 0 640 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glowWarm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(318 228) rotate(90) scale(220 180)">
+      <stop stop-color="#FFDC9C" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFDC9C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMint" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(340 370) rotate(90) scale(290 240)">
+      <stop stop-color="#BFE6DB" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#BFE6DB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panelFill" x1="320" y1="112" x2="320" y2="846" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EE"/>
+      <stop offset="1" stop-color="#FFF0DA"/>
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="146" y1="112" x2="494" y2="846" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F36C3D"/>
+      <stop offset="1" stop-color="#2FA08B"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="318" cy="226" rx="208" ry="178" fill="url(#glowWarm)"/>
+  <ellipse cx="334" cy="372" rx="256" ry="256" fill="url(#glowMint)"/>
+
+  <path d="M198 146C198 123.909 215.909 106 238 106H402C424.091 106 442 123.909 442 146V172C442 216.183 477.817 252 522 252V252C544.091 252 562 269.909 562 292V766C562 810.183 526.183 846 482 846H158C113.817 846 78 810.183 78 766V292C78 269.909 95.9086 252 118 252V252C162.183 252 198 216.183 198 172V146Z" fill="url(#panelFill)"/>
+  <path d="M198 146C198 123.909 215.909 106 238 106H402C424.091 106 442 123.909 442 146V172C442 216.183 477.817 252 522 252V252C544.091 252 562 269.909 562 292V766C562 810.183 526.183 846 482 846H158C113.817 846 78 810.183 78 766V292C78 269.909 95.9086 252 118 252V252C162.183 252 198 216.183 198 172V146Z" stroke="url(#panelStroke)" stroke-width="12"/>
+
+  <rect x="132" y="326" width="376" height="332" rx="52" fill="#FFF8EE" fill-opacity="0.84" stroke="#18211F" stroke-opacity="0.08" stroke-width="4" stroke-dasharray="10 12"/>
+  <path d="M250 402C250 363.34 281.34 332 320 332V332C358.66 332 390 363.34 390 402V454H250V402Z" fill="#F9E6C5"/>
+  <rect x="222" y="454" width="196" height="138" rx="44" fill="#F9E6C5"/>
+
+  <text x="320" y="724" text-anchor="middle" fill="#18211F" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="28" font-weight="800" letter-spacing="1.2">
+    TRANSPARENT PHOTO
+  </text>
+  <text x="320" y="762" text-anchor="middle" fill="#5A615C" font-family="Trebuchet MS, Segoe UI, sans-serif" font-size="22" font-weight="600">
+    replace with your cutout later
+  </text>
+</svg>
