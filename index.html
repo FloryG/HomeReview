@@ -18,7 +18,7 @@
 
       <div class="intro__inner">
         <p class="intro__welcome" data-i18n="introWelcome">Thanks for staying with us.</p>
-        <h1 class="intro__title" id="intro-title">Gál-Omoragbon Rezidencia</h1>
+        <h1 class="intro__title" id="intro-title" data-brand>Gál-Omoragbon Rezidencia</h1>
         <p class="intro__hint" data-i18n="introHint">
           Scroll down for the highly official household archive.
         </p>
@@ -37,7 +37,7 @@
       <header class="topbar" data-reveal>
         <a class="brand" href="#home" aria-label="Gál-Omoragbon Rezidencia home">
           <span class="brand__dot"></span>
-          <span class="brand__name">Gál-Omoragbon Rezidencia</span>
+          <span class="brand__name" data-brand>Gál-Omoragbon Rezidencia</span>
         </a>
 
         <div class="lang-toggle" role="group" aria-label="Language switcher">
@@ -74,12 +74,7 @@
               Later the form can offer preset joke ranges instead of normal ratings.
             </p>
 
-            <div class="scale-preview" aria-label="Example rating scales">
-              <span class="scale-pill" data-i18n="scale1">1-17 pillows</span>
-              <span class="scale-pill" data-i18n="scale2">12-39 vibes</span>
-              <span class="scale-pill" data-i18n="scale3">0-5 snack crimes</span>
-              <span class="scale-pill" data-i18n="scale4">3-11 regrets</span>
-            </div>
+            <div class="scale-preview" id="scale-preview" aria-label="Example rating scales"></div>
           </div>
         </section>
 
@@ -96,16 +91,14 @@
 
         <section class="kiosk" data-reveal>
           <div class="kiosk__copy">
-            <p class="eyebrow" data-i18n="kioskEyebrow">Submission kiosk</p>
-            <h2 data-i18n="kioskTitle">The funny review button can live here later.</h2>
-            <p data-i18n="kioskBody">
-              For now this is a dressed-up placeholder, so we can focus on the look and feel
-              before connecting the real form.
+            <p class="eyebrow" data-i18n="formEyebrow">Future review form</p>
+            <h2 data-i18n="formTitle">Editable questions, strange scales, mandatory GIF energy.</h2>
+            <p data-i18n="formBody">
+              These are dummy fields for now. Edit them in config.js and they will be ready for
+              the Google Sheets backend later.
             </p>
           </div>
-          <button class="kiosk__button" type="button" aria-disabled="true" data-i18n="kioskButton">
-            Submit My Highly Reliable Statement
-          </button>
+          <div class="form-preview" id="form-preview"></div>
         </section>
 
         <section class="reviews" id="reviews" data-reveal>
@@ -126,6 +119,7 @@
       </main>
     </div>
 
+    <script src="config.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
